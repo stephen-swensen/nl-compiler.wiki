@@ -71,7 +71,7 @@ We make a full-hearted attempt at implementing solid compiler error handling, in
   * A logging mechanism with suitable abstraction for use in different contexts like command line compiler, compiler as a service, eval compiler, interactive compiler, and VS hosting compiler
   * Sensible error recovery
 
-The list of error messages and error codes can currently be found at http://code.google.com/p/nl-compiler/source/browse/NL/CompilerMessages.fs.
+The list of error messages and error codes can currently be found at https://github.com/stephen-swensen/nl-compiler/blob/master/NL/CompilerMessages.fs.
 
 All log messages are sent via the static functions of the `CompilerMessages` module, where `CompilerMessages.Log : CompilerMessage -> ()` is the general entry point for all formalized error messages. `CompilerMessages.Log`s job is to trigger a global, ThreadStatic event which may have zero or more subscribers. `AbstractMessageSink` is an abstract message sink which subscribes to the log event on initialization and unsubscribes when disposed. `BasicMessageSink` is an implementation sufficient for most internal log orchestration (tracking errors through compilation pipeline, optionally logging messages to stdout and stderr). Key takeaways are
   * All messages should be logged via functions of `CompilerMessages`
