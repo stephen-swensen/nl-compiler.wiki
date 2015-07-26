@@ -5,4 +5,4 @@ nli.exe is the interactive compiler for NL, a .NET console application which pro
 
 # Screenshot #
 
-![https://nl-compiler.googlecode.com/hg/images/nli-screenshot.png](https://nl-compiler.googlecode.com/hg/images/nli-screenshot.png)
+![nli screen shot](../blob/master/images/nli-screenshot.png)
