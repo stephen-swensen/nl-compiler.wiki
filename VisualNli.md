@@ -8,7 +8,7 @@ Bits of NL code are submitted interactively using CTRL+ENTER (if no code selecte
 
 # Screenshot #
 
-![https://nl-compiler.googlecode.com/hg/images/vnli-screenshot.png](https://nl-compiler.googlecode.com/hg/images/vnli-screenshot.png)
+![vnli screenshot](blob/master/images/vnli-screenshot.png?raw=true)
 
 # Performance Metrics of Real-time Error Indicators #
 
