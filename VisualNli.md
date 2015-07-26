@@ -8,7 +8,7 @@ Bits of NL code are submitted interactively using CTRL+ENTER (if no code selecte
 
 # Screenshot #
 
-![vnli screenshot](blob/master/images/vnli-screenshot.png?raw=true)
+![vnli screenshot](../blob/master/images/vnli-screenshot.png?raw=true)
 
 # Performance Metrics of Real-time Error Indicators #
 
